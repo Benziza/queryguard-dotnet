@@ -14,17 +14,17 @@
     <EntityFrameworkCoreVersion Condition="'$(IsPackable)' == 'true' and '$(TargetFramework)' == 'net8.0'">8.0.1</EntityFrameworkCoreVersion>
     <EntityFrameworkCoreVersion Condition="'$(IsPackable)' == 'true' and '$(EntityFrameworkCoreVersion)' == ''">10.0.0</EntityFrameworkCoreVersion>
     <EntityFrameworkCoreVersion Condition="'$(TargetFramework)' == 'net8.0' and '$(EntityFrameworkCoreVersion)' == ''">8.0.34</EntityFrameworkCoreVersion>
-    <EntityFrameworkCoreVersion Condition="'$(EntityFrameworkCoreVersion)' == ''">10.0.12</EntityFrameworkCoreVersion>
+    <EntityFrameworkCoreVersion Condition="'$(EntityFrameworkCoreVersion)' == ''">10.0.15</EntityFrameworkCoreVersion>
 
     <MicrosoftExtensionsVersion Condition="'$(IsPackable)' == 'true' and '$(TargetFramework)' == 'net8.0'">8.0.2</MicrosoftExtensionsVersion>
     <MicrosoftExtensionsVersion Condition="'$(IsPackable)' == 'true' and '$(MicrosoftExtensionsVersion)' == ''">10.0.0</MicrosoftExtensionsVersion>
     <MicrosoftExtensionsVersion Condition="'$(TargetFramework)' == 'net8.0' and '$(MicrosoftExtensionsVersion)' == ''">8.0.2</MicrosoftExtensionsVersion>
-    <MicrosoftExtensionsVersion Condition="'$(MicrosoftExtensionsVersion)' == ''">10.0.12</MicrosoftExtensionsVersion>
+    <MicrosoftExtensionsVersion Condition="'$(MicrosoftExtensionsVersion)' == ''">10.0.15</MicrosoftExtensionsVersion>
 
     <MicrosoftExtensionsLoggingVersion Condition="'$(IsPackable)' == 'true' and '$(TargetFramework)' == 'net8.0'">8.0.2</MicrosoftExtensionsLoggingVersion>
     <MicrosoftExtensionsLoggingVersion Condition="'$(IsPackable)' == 'true' and '$(MicrosoftExtensionsLoggingVersion)' == ''">10.0.0</MicrosoftExtensionsLoggingVersion>
     <MicrosoftExtensionsLoggingVersion Condition="'$(TargetFramework)' == 'net8.0' and '$(MicrosoftExtensionsLoggingVersion)' == ''">8.0.3</MicrosoftExtensionsLoggingVersion>
-    <MicrosoftExtensionsLoggingVersion Condition="'$(MicrosoftExtensionsLoggingVersion)' == ''">10.0.12</MicrosoftExtensionsLoggingVersion>
+    <MicrosoftExtensionsLoggingVersion Condition="'$(MicrosoftExtensionsLoggingVersion)' == ''">10.0.15</MicrosoftExtensionsLoggingVersion>
 
     <AspNetCoreTestingVersion Condition="'$(IsPackable)' == 'true' and '$(TargetFramework)' == 'net8.0'">8.0.1</AspNetCoreTestingVersion>
     <AspNetCoreTestingVersion Condition="'$(IsPackable)' == 'true' and '$(AspNetCoreTestingVersion)' == ''">10.0.0</AspNetCoreTestingVersion>
@@ -54,7 +54,7 @@
   </ItemGroup>
 
   <ItemGroup Label="Provider integration dependencies (net10.0 only)">
-    <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.3" />
+    <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.4" />
     <PackageVersion Include="Testcontainers.PostgreSql" Version="4.16.0" />
     <PackageVersion Include="Testcontainers.MsSql" Version="4.16.0" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="$(EntityFrameworkCoreVersion)" />
